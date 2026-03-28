@@ -1,0 +1,254 @@
+{
+  "nav": {
+    "economy": "経済",
+    "dividends": "配当",
+    "exchange": "為替",
+    "compound": "複利",
+    "about": "概要",
+    "contact": "お問い合わせ",
+    "toggleDark": "ダークモード切替",
+    "openMenu": "メニューを開く",
+    "closeMenu": "メニューを閉じる"
+  },
+  "home": {
+    "hero": {
+      "title": "金融計算機とツール",
+      "subtitle": "プロ級の経済ダッシュボード、配当トラッカー、通貨コンバーター、複利計算機 — すべて無料。",
+      "ctaEconomy": "経済を見る",
+      "ctaDividends": "配当を追跡",
+      "ctaExchange": "通貨を変換",
+      "ctaCompound": "成長を計算"
+    },
+    "tools": {
+      "title": "金融ツール",
+      "subtitle": "情報に基づいた財務決定を行うために必要なすべて",
+      "economy": {
+        "title": "経済ダッシュボード",
+        "description": "FRED APIによるGDP、インフレ、金利、失業率のリアルタイムデータ。"
+      },
+      "dividends": {
+        "title": "配当トラッカー",
+        "description": "配当株、利回り、支払い履歴、今後の配当カレンダーを追跡。"
+      },
+      "exchange": {
+        "title": "通貨換算",
+        "description": "180以上の通貨のリアルタイム為替レートと履歴トレンドチャート。"
+      },
+      "compound": {
+        "title": "複利計算",
+        "description": "インタラクティブなチャートと詳細な予測で複利の力を可視化。"
+      }
+    },
+    "features": {
+      "title": "FinCalcHubを選ぶ理由",
+      "free": {
+        "title": "100%無料",
+        "description": "すべてのツールは登録不要で完全無料です。"
+      },
+      "realtime": {
+        "title": "リアルタイムデータ",
+        "description": "権威あるソースによるデータ：FRED、Yahoo Finance、ExchangeRate-API。"
+      },
+      "global": {
+        "title": "グローバルカバレッジ",
+        "description": "7言語対応、180以上の通貨とグローバル経済指標。"
+      },
+      "privacy": {
+        "title": "プライバシー優先",
+        "description": "アカウント不要、分析以外のトラッキングなし。データはあなたのものです。"
+      }
+    },
+    "stats": {
+      "currencies": "対応通貨",
+      "indicators": "経済指標",
+      "languages": "言語",
+      "updates": "毎時更新"
+    }
+  },
+  "economy": {
+    "title": "経済指標ダッシュボード",
+    "description": "主要な米国経済指標をリアルタイムで追跡。",
+    "gdp": "GDP成長率",
+    "inflation": "インフレ率（CPI）",
+    "interestRate": "フェデラルファンド金利",
+    "unemployment": "失業率",
+    "lastUpdated": "最終更新",
+    "source": "出典：FRED（連邦準備制度経済データ）",
+    "loading": "経済データを読み込み中...",
+    "error": "経済データの読み込みに失敗しました。再試行してください。",
+    "percentChange": "% 前年比変化",
+    "chartTitle": "過去のトレンド",
+    "noData": "データがありません"
+  },
+  "dividends": {
+    "title": "配当株トラッカー",
+    "description": "配当株を検索・追跡し、利回り、支払い履歴、カレンダーを確認。",
+    "search": "ティッカーシンボルを検索（例：AAPL、JNJ、KO）",
+    "searchBtn": "検索",
+    "ticker": "シンボル",
+    "company": "会社",
+    "price": "価格",
+    "yield": "配当利回り",
+    "frequency": "頻度",
+    "lastDividend": "最新配当",
+    "exDate": "権利落ち日",
+    "payDate": "支払日",
+    "loading": "配当データを読み込み中...",
+    "error": "データの読み込みに失敗しました。ティッカーシンボルを確認してください。",
+    "noResults": "このシンボルの配当データが見つかりません。",
+    "calendar": {
+      "title": "今後の配当カレンダー",
+      "subtitle": "今後30日間の人気株の配当イベント"
+    },
+    "history": {
+      "title": "配当履歴",
+      "amount": "金額",
+      "date": "日付"
+    }
+  },
+  "exchange": {
+    "title": "通貨換算計算機",
+    "description": "毎時更新のライブレートで180以上の世界通貨間で換算。",
+    "amount": "金額",
+    "from": "元通貨",
+    "to": "換算先",
+    "convert": "換算",
+    "result": "結果",
+    "rate": "為替レート",
+    "lastUpdated": "レート更新時刻",
+    "swap": "通貨を入替",
+    "loading": "為替レートを読み込み中...",
+    "error": "為替レートの読み込みに失敗しました。再試行してください。",
+    "popular": "人気通貨",
+    "allCurrencies": "すべての通貨"
+  },
+  "compound": {
+    "title": "複利計算機",
+    "description": "複利の力で投資がどのように成長するかを計算。",
+    "principal": "初期投資額",
+    "rate": "年利率（%）",
+    "years": "期間（年）",
+    "frequency": "複利計算頻度",
+    "frequencies": {
+      "annually": "年1回",
+      "semiannually": "年2回",
+      "quarterly": "四半期ごと",
+      "monthly": "毎月",
+      "daily": "毎日"
+    },
+    "contributions": "月次積立額",
+    "calculate": "計算",
+    "result": {
+      "finalAmount": "最終金額",
+      "totalInterest": "利息合計",
+      "totalContributions": "積立合計",
+      "initialInvestment": "初期投資額"
+    },
+    "chart": {
+      "title": "時間による成長",
+      "year": "年",
+      "balance": "残高",
+      "principal": "元本",
+      "interest": "利息"
+    }
+  },
+  "about": {
+    "title": "FinCalcHubについて",
+    "description": "世界中の投資家、学生、専門家のための無料金融ツール。",
+    "mission": {
+      "title": "私たちのミッション",
+      "body": "FinCalcHubは権威あるデータソースによるプロ品質の無料金融ツールを提供します。"
+    },
+    "tools": {
+      "title": "私たちのツール",
+      "body": "経済指標ダッシュボード、配当株トラッカー、180通貨対応換算計算機、複利計算機を提供しています。"
+    },
+    "data": {
+      "title": "データソース",
+      "fred": "FRED（連邦準備制度経済データ）— 米国経済指標",
+      "yahoo": "Yahoo Finance — 配当株データ",
+      "exchangerate": "ExchangeRate-API — リアルタイム為替レート（180+通貨）"
+    },
+    "contact": {
+      "title": "お問い合わせ",
+      "body": "ご質問やフィードバックがありましたら、ぜひお聞かせください。",
+      "cta": "お問い合わせ"
+    }
+  },
+  "contact": {
+    "title": "お問い合わせ",
+    "description": "メッセージをお送りください。できるだけ早く返信いたします。",
+    "name": "お名前",
+    "email": "メールアドレス",
+    "subject": "件名",
+    "message": "メッセージ",
+    "send": "送信",
+    "success": "ありがとうございます！メッセージが送信されました。",
+    "error": "メッセージの送信に失敗しました。再試行してください。",
+    "required": "このフィールドは必須です",
+    "invalidEmail": "有効なメールアドレスを入力してください"
+  },
+  "privacy": {
+    "title": "プライバシーポリシー",
+    "description": "FinCalcHubがあなたの情報をどのように収集、使用、保護するか。"
+  },
+  "terms": {
+    "title": "利用規約",
+    "description": "FinCalcHubの利用に関する規約と条件。"
+  },
+  "cookie": {
+    "message": "当サイトではCookieを使用して体験を向上させ、Google AdSenseによるパーソナライズ広告を表示しています。継続して利用することで、Cookie使用に同意したものとみなします。",
+    "accept": "すべて受け入れる",
+    "manage": "設定を管理"
+  },
+  "footer": {
+    "tagline": "誰でも使える無料金融ツール。",
+    "tools": "ツール",
+    "company": "会社",
+    "legal": "法的情報",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "contact": "お問い合わせ",
+    "about": "概要",
+    "rights": "All rights reserved.",
+    "adDisclosure": "このサイトはGoogle AdSenseを使用しています。広告はツールを無料に保つのに役立ちます。"
+  },
+  "meta": {
+    "home": {
+      "title": "FinCalcHub — 無料金融計算機",
+      "description": "無料金融計算機：経済ダッシュボード、配当トラッカー、通貨換算、複利計算機。"
+    },
+    "economy": {
+      "title": "経済指標ダッシュボード — FinCalcHub",
+      "description": "FREDライブデータで米国のGDP、インフレ、金利、失業率を追跡。"
+    },
+    "dividends": {
+      "title": "配当トラッカー — FinCalcHub",
+      "description": "配当株を検索し、利回り、支払い履歴、カレンダーを確認。"
+    },
+    "exchange": {
+      "title": "通貨換算計算機 — 180通貨 — FinCalcHub",
+      "description": "ライブレートで180以上の世界通貨間を換算。毎時更新の無料計算機。"
+    },
+    "compound": {
+      "title": "複利計算機 — FinCalcHub",
+      "description": "インタラクティブなチャートで複利を計算。投資が時間とともにどのように成長するかを確認。"
+    },
+    "about": {
+      "title": "FinCalcHubについて — 無料金融ツール",
+      "description": "プロ品質の無料金融ツールを提供するFinCalcHubのミッションについて。"
+    },
+    "contact": {
+      "title": "FinCalcHubへのお問い合わせ",
+      "description": "ご質問、フィードバック、サポートについてFinCalcHubチームにお問い合わせください。"
+    },
+    "privacy": {
+      "title": "プライバシーポリシー — FinCalcHub",
+      "description": "GDPR、CCPA、Cookie、Google AdSenseのデータ慣行に関するFinCalcHubのプライバシーポリシー。"
+    },
+    "terms": {
+      "title": "利用規約 — FinCalcHub",
+      "description": "無料金融計算ツールの使用を規定するFinCalcHubの利用規約。"
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "nav": {
+    "economy": "Economie",
+    "dividends": "Dividendes",
+    "exchange": "Change",
+    "compound": "Interet compose",
+    "about": "A propos",
+    "contact": "Contact",
+    "toggleDark": "Basculer mode sombre",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "home": {
+    "hero": {
+      "title": "Calculatrices Financieres et Outils",
+      "subtitle": "Tableaux de bord economiques, suivi des dividendes, convertisseurs de devises et calculatrices d'interet compose — tout gratuit.",
+      "ctaEconomy": "Voir l'economie",
+      "ctaDividends": "Suivre les dividendes",
+      "ctaExchange": "Convertir les devises",
+      "ctaCompound": "Calculer la croissance"
+    },
+    "tools": {
+      "title": "Nos Outils Financiers",
+      "subtitle": "Tout ce dont vous avez besoin pour prendre des decisions financieres eclairees",
+      "economy": {
+        "title": "Tableau de Bord Economique",
+        "description": "Donnees en temps reel sur le PIB, l'inflation, les taux d'interet et le chomage via l'API FRED."
+      },
+      "dividends": {
+        "title": "Suivi des Dividendes",
+        "description": "Suivez les actions a dividendes, les rendements, les historiques de paiement et les calendriers."
+      },
+      "exchange": {
+        "title": "Change de Devises",
+        "description": "Taux de change en direct pour plus de 180 devises avec graphiques de tendance historiques."
+      },
+      "compound": {
+        "title": "Interet Compose",
+        "description": "Visualisez la puissance de la capitalisation avec des graphiques interactifs et des projections detaillees."
+      }
+    },
+    "features": {
+      "title": "Pourquoi Choisir FinCalcHub?",
+      "free": {
+        "title": "100% Gratuit",
+        "description": "Tous les outils sont entierement gratuits sans inscription requise."
+      },
+      "realtime": {
+        "title": "Donnees en Temps Reel",
+        "description": "Alimente par des sources faisant autorite : FRED, Yahoo Finance et ExchangeRate-API."
+      },
+      "global": {
+        "title": "Couverture Mondiale",
+        "description": "Plus de 180 devises et indicateurs economiques mondiaux en 7 langues."
+      },
+      "privacy": {
+        "title": "Confidentialite d'Abord",
+        "description": "Pas de comptes, pas de suivi au-dela des analyses. Vos donnees restent les votres."
+      }
+    },
+    "stats": {
+      "currencies": "Devises Supportees",
+      "indicators": "Indicateurs Economiques",
+      "languages": "Langues",
+      "updates": "Mises a jour horaires"
+    }
+  },
+  "economy": {
+    "title": "Tableau de Bord des Indicateurs Economiques",
+    "description": "Suivez les principaux indicateurs economiques americains en temps reel.",
+    "gdp": "Taux de Croissance du PIB",
+    "inflation": "Taux d'Inflation (IPC)",
+    "interestRate": "Taux des Fonds Federaux",
+    "unemployment": "Taux de Chomage",
+    "lastUpdated": "Derniere mise a jour",
+    "source": "Source : FRED (Donnees Economiques de la Reserve Federale)",
+    "loading": "Chargement des donnees economiques...",
+    "error": "Echec du chargement des donnees economiques. Veuillez reessayer.",
+    "percentChange": "% Variation en glissement annuel",
+    "chartTitle": "Tendance Historique",
+    "noData": "Aucune donnee disponible"
+  },
+  "dividends": {
+    "title": "Suivi des Actions a Dividendes",
+    "description": "Recherchez et suivez les actions versant des dividendes avec rendement, historique et calendrier.",
+    "search": "Rechercher le symbole boursier (ex. AAPL, JNJ, KO)",
+    "searchBtn": "Rechercher",
+    "ticker": "Symbole",
+    "company": "Societe",
+    "price": "Prix",
+    "yield": "Rendement",
+    "frequency": "Frequence",
+    "lastDividend": "Dernier Dividende",
+    "exDate": "Date Ex-Dividende",
+    "payDate": "Date de Paiement",
+    "loading": "Chargement des donnees de dividendes...",
+    "error": "Echec du chargement des donnees. Verifiez le symbole boursier.",
+    "noResults": "Aucune donnee de dividende trouvee pour ce symbole.",
+    "calendar": {
+      "title": "Calendrier des Dividendes a Venir",
+      "subtitle": "Evenements de dividendes pour les actions populaires dans les 30 prochains jours"
+    },
+    "history": {
+      "title": "Historique des Dividendes",
+      "amount": "Montant",
+      "date": "Date"
+    }
+  },
+  "exchange": {
+    "title": "Calculatrice de Change",
+    "description": "Convertissez entre plus de 180 devises mondiales avec des taux en direct mis a jour toutes les heures.",
+    "amount": "Montant",
+    "from": "De",
+    "to": "Vers",
+    "convert": "Convertir",
+    "result": "Resultat",
+    "rate": "Taux de Change",
+    "lastUpdated": "Taux mis a jour",
+    "swap": "Echanger les devises",
+    "loading": "Chargement des taux de change...",
+    "error": "Echec du chargement des taux. Veuillez reessayer.",
+    "popular": "Devises Populaires",
+    "allCurrencies": "Toutes les Devises"
+  },
+  "compound": {
+    "title": "Calculatrice d'Interet Compose",
+    "description": "Calculez comment votre investissement croit avec la puissance des interets composes.",
+    "principal": "Investissement Initial",
+    "rate": "Taux d'Interet Annuel (%)",
+    "years": "Duree (Annees)",
+    "frequency": "Frequence de Capitalisation",
+    "frequencies": {
+      "annually": "Annuellement",
+      "semiannually": "Semi-Annuellement",
+      "quarterly": "Trimestriellement",
+      "monthly": "Mensuellement",
+      "daily": "Quotidiennement"
+    },
+    "contributions": "Contribution Mensuelle",
+    "calculate": "Calculer",
+    "result": {
+      "finalAmount": "Montant Final",
+      "totalInterest": "Interets Totaux Gagnes",
+      "totalContributions": "Contributions Totales",
+      "initialInvestment": "Investissement Initial"
+    },
+    "chart": {
+      "title": "Croissance dans le Temps",
+      "year": "Annee",
+      "balance": "Solde",
+      "principal": "Principal",
+      "interest": "Interet"
+    }
+  },
+  "about": {
+    "title": "A propos de FinCalcHub",
+    "description": "Outils financiers gratuits pour les investisseurs, etudiants et professionnels du monde entier.",
+    "mission": {
+      "title": "Notre Mission",
+      "body": "FinCalcHub fournit des outils financiers gratuits de qualite professionnelle alimentes par des sources de donnees faisant autorite."
+    },
+    "tools": {
+      "title": "Nos Outils",
+      "body": "Nous proposons un tableau de bord des indicateurs economiques, un suivi des actions a dividendes, une calculatrice de change pour 180 devises et une calculatrice d'interet compose."
+    },
+    "data": {
+      "title": "Sources de Donnees",
+      "fred": "FRED (Donnees Economiques de la Reserve Federale) pour les indicateurs economiques americains",
+      "yahoo": "Yahoo Finance pour les donnees d'actions a dividendes",
+      "exchangerate": "ExchangeRate-API pour les taux de change en direct (180+ devises)"
+    },
+    "contact": {
+      "title": "Contactez-Nous",
+      "body": "Des questions ou des commentaires? Nous serions ravis d'avoir de vos nouvelles.",
+      "cta": "Prendre Contact"
+    }
+  },
+  "contact": {
+    "title": "Contactez-Nous",
+    "description": "Envoyez-nous un message et nous vous repondrons dans les plus brefs delais.",
+    "name": "Votre Nom",
+    "email": "Adresse Email",
+    "subject": "Sujet",
+    "message": "Message",
+    "send": "Envoyer le Message",
+    "success": "Merci ! Votre message a ete envoye avec succes.",
+    "error": "Echec de l'envoi du message. Veuillez reessayer.",
+    "required": "Ce champ est obligatoire",
+    "invalidEmail": "Veuillez saisir une adresse email valide"
+  },
+  "privacy": {
+    "title": "Politique de Confidentialite",
+    "description": "Comment FinCalcHub collecte, utilise et protege vos informations."
+  },
+  "terms": {
+    "title": "Conditions d'Utilisation",
+    "description": "Conditions generales d'utilisation de FinCalcHub."
+  },
+  "cookie": {
+    "message": "Nous utilisons des cookies pour ameliorer votre experience et diffuser des publicites personnalisees via Google AdSense. En continuant, vous acceptez notre utilisation des cookies.",
+    "accept": "Tout Accepter",
+    "manage": "Gerer les Preferences"
+  },
+  "footer": {
+    "tagline": "Outils financiers gratuits pour tous.",
+    "tools": "Outils",
+    "company": "Societe",
+    "legal": "Juridique",
+    "privacy": "Politique de Confidentialite",
+    "terms": "Conditions d'Utilisation",
+    "contact": "Contact",
+    "about": "A propos",
+    "rights": "Tous droits reserves.",
+    "adDisclosure": "Ce site utilise Google AdSense. Les publicites aident a maintenir nos outils gratuits."
+  },
+  "meta": {
+    "home": {
+      "title": "FinCalcHub — Calculatrices Financieres Gratuites",
+      "description": "Calculatrices financieres gratuites : tableau de bord economique, suivi des dividendes, change de devises et calculatrice d'interet compose."
+    },
+    "economy": {
+      "title": "Tableau de Bord des Indicateurs Economiques — FinCalcHub",
+      "description": "Suivez le PIB, l'inflation, les taux d'interet et le chomage americains avec les donnees FRED en direct."
+    },
+    "dividends": {
+      "title": "Suivi des Actions a Dividendes — FinCalcHub",
+      "description": "Recherchez des actions a dividendes, consultez les rendements, l'historique des paiements et les calendriers."
+    },
+    "exchange": {
+      "title": "Calculatrice de Change — 180 Devises — FinCalcHub",
+      "description": "Convertissez entre 180+ devises mondiales avec des taux de change en direct. Calculatrice gratuite mise a jour toutes les heures."
+    },
+    "compound": {
+      "title": "Calculatrice d'Interet Compose — FinCalcHub",
+      "description": "Calculez les interets composes avec des graphiques interactifs. Voyez comment votre investissement croit dans le temps."
+    },
+    "about": {
+      "title": "A propos de FinCalcHub — Outils Financiers Gratuits",
+      "description": "En savoir plus sur la mission de FinCalcHub de fournir des outils financiers gratuits de qualite professionnelle."
+    },
+    "contact": {
+      "title": "Contacter FinCalcHub",
+      "description": "Prenez contact avec l'equipe FinCalcHub pour des questions, des commentaires ou du soutien."
+    },
+    "privacy": {
+      "title": "Politique de Confidentialite — FinCalcHub",
+      "description": "Politique de confidentialite de FinCalcHub couvrant le RGPD, le CCPA, les cookies et les pratiques de donnees Google AdSense."
+    },
+    "terms": {
+      "title": "Conditions d'Utilisation — FinCalcHub",
+      "description": "Conditions d'utilisation de FinCalcHub regissant l'utilisation de nos outils de calcul financier gratuits."
+    }
+  }
+}

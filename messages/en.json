@@ -1,0 +1,254 @@
+{
+  "nav": {
+    "economy": "Economy",
+    "dividends": "Dividends",
+    "exchange": "Exchange",
+    "compound": "Compound",
+    "about": "About",
+    "contact": "Contact",
+    "toggleDark": "Toggle dark mode",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "home": {
+    "hero": {
+      "title": "Financial Calculators & Tools",
+      "subtitle": "Professional-grade economic dashboards, dividend trackers, currency converters, and compound interest calculators — all free.",
+      "ctaEconomy": "View Economy",
+      "ctaDividends": "Track Dividends",
+      "ctaExchange": "Convert Currency",
+      "ctaCompound": "Calculate Growth"
+    },
+    "tools": {
+      "title": "Our Financial Tools",
+      "subtitle": "Everything you need to make informed financial decisions",
+      "economy": {
+        "title": "Economic Dashboard",
+        "description": "Real-time GDP, inflation, interest rates, and unemployment data powered by FRED API."
+      },
+      "dividends": {
+        "title": "Dividend Tracker",
+        "description": "Track dividend stocks, yields, payout histories, and upcoming payment calendars."
+      },
+      "exchange": {
+        "title": "Currency Exchange",
+        "description": "Live exchange rates for 180+ currencies with historical trend charts."
+      },
+      "compound": {
+        "title": "Compound Interest",
+        "description": "Visualize the power of compounding with interactive charts and detailed projections."
+      }
+    },
+    "features": {
+      "title": "Why Choose FinCalcHub?",
+      "free": {
+        "title": "100% Free",
+        "description": "All tools are completely free with no registration required."
+      },
+      "realtime": {
+        "title": "Real-Time Data",
+        "description": "Powered by authoritative sources: FRED, Yahoo Finance, and ExchangeRate-API."
+      },
+      "global": {
+        "title": "Global Coverage",
+        "description": "180+ currencies and global economic indicators from 7 languages."
+      },
+      "privacy": {
+        "title": "Privacy First",
+        "description": "No accounts, no tracking beyond analytics. Your data stays yours."
+      }
+    },
+    "stats": {
+      "currencies": "Currencies Supported",
+      "indicators": "Economic Indicators",
+      "languages": "Languages",
+      "updates": "Hourly Updates"
+    }
+  },
+  "economy": {
+    "title": "Economic Indicators Dashboard",
+    "description": "Track key US economic indicators including GDP, inflation, interest rates, and unemployment in real time.",
+    "gdp": "GDP Growth Rate",
+    "inflation": "Inflation Rate (CPI)",
+    "interestRate": "Federal Funds Rate",
+    "unemployment": "Unemployment Rate",
+    "lastUpdated": "Last updated",
+    "source": "Source: FRED (Federal Reserve Economic Data)",
+    "loading": "Loading economic data...",
+    "error": "Failed to load economic data. Please try again.",
+    "percentChange": "% Year-over-Year Change",
+    "chartTitle": "Historical Trend",
+    "noData": "No data available"
+  },
+  "dividends": {
+    "title": "Dividend Stock Tracker",
+    "description": "Search and track dividend-paying stocks with yield, payout history, and upcoming dividend calendar.",
+    "search": "Search ticker symbol (e.g. AAPL, JNJ, KO)",
+    "searchBtn": "Search",
+    "ticker": "Ticker",
+    "company": "Company",
+    "price": "Price",
+    "yield": "Div. Yield",
+    "frequency": "Frequency",
+    "lastDividend": "Last Dividend",
+    "exDate": "Ex-Date",
+    "payDate": "Pay Date",
+    "loading": "Loading dividend data...",
+    "error": "Failed to load dividend data. Please check the ticker symbol.",
+    "noResults": "No dividend data found for this ticker.",
+    "calendar": {
+      "title": "Upcoming Dividend Calendar",
+      "subtitle": "Dividend events for popular stocks in the next 30 days"
+    },
+    "history": {
+      "title": "Dividend History",
+      "amount": "Amount",
+      "date": "Date"
+    }
+  },
+  "exchange": {
+    "title": "Currency Exchange Calculator",
+    "description": "Convert between 180+ world currencies with live exchange rates updated hourly.",
+    "amount": "Amount",
+    "from": "From",
+    "to": "To",
+    "convert": "Convert",
+    "result": "Result",
+    "rate": "Exchange Rate",
+    "lastUpdated": "Rates updated",
+    "swap": "Swap currencies",
+    "loading": "Loading exchange rates...",
+    "error": "Failed to load exchange rates. Please try again.",
+    "popular": "Popular Currencies",
+    "allCurrencies": "All Currencies"
+  },
+  "compound": {
+    "title": "Compound Interest Calculator",
+    "description": "Calculate how your investment grows over time with the power of compound interest.",
+    "principal": "Initial Investment",
+    "rate": "Annual Interest Rate (%)",
+    "years": "Time Period (Years)",
+    "frequency": "Compounding Frequency",
+    "frequencies": {
+      "annually": "Annually",
+      "semiannually": "Semi-Annually",
+      "quarterly": "Quarterly",
+      "monthly": "Monthly",
+      "daily": "Daily"
+    },
+    "contributions": "Monthly Contribution",
+    "calculate": "Calculate",
+    "result": {
+      "finalAmount": "Final Amount",
+      "totalInterest": "Total Interest Earned",
+      "totalContributions": "Total Contributions",
+      "initialInvestment": "Initial Investment"
+    },
+    "chart": {
+      "title": "Growth Over Time",
+      "year": "Year",
+      "balance": "Balance",
+      "principal": "Principal",
+      "interest": "Interest"
+    }
+  },
+  "about": {
+    "title": "About FinCalcHub",
+    "description": "Free financial calculators and economic data tools for investors, students, and professionals worldwide.",
+    "mission": {
+      "title": "Our Mission",
+      "body": "FinCalcHub provides free, professional-grade financial tools powered by authoritative data sources. Our goal is to democratize access to financial information for investors, students, and professionals around the world."
+    },
+    "tools": {
+      "title": "Our Tools",
+      "body": "We offer an economic indicators dashboard powered by the Federal Reserve's FRED API, a dividend stock tracker using Yahoo Finance data, a 180-currency exchange calculator with live rates, and a compound interest calculator with interactive visualizations."
+    },
+    "data": {
+      "title": "Data Sources",
+      "fred": "FRED (Federal Reserve Economic Data) for US economic indicators",
+      "yahoo": "Yahoo Finance for dividend stock data",
+      "exchangerate": "ExchangeRate-API for live currency rates (180+ currencies)"
+    },
+    "contact": {
+      "title": "Contact Us",
+      "body": "Have questions or feedback? We'd love to hear from you.",
+      "cta": "Get in Touch"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "Send us a message and we'll get back to you as soon as possible.",
+    "name": "Your Name",
+    "email": "Email Address",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send Message",
+    "success": "Thank you! Your message has been sent successfully.",
+    "error": "Failed to send message. Please try again.",
+    "required": "This field is required",
+    "invalidEmail": "Please enter a valid email address"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "description": "How FinCalcHub collects, uses, and protects your information."
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "description": "Terms and conditions for using FinCalcHub."
+  },
+  "cookie": {
+    "message": "We use cookies to enhance your experience and serve personalized ads via Google AdSense. By continuing, you agree to our use of cookies.",
+    "accept": "Accept All",
+    "manage": "Manage Preferences"
+  },
+  "footer": {
+    "tagline": "Free financial tools for everyone.",
+    "tools": "Tools",
+    "company": "Company",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "contact": "Contact",
+    "about": "About",
+    "rights": "All rights reserved.",
+    "adDisclosure": "This site uses Google AdSense. Ads help keep our tools free."
+  },
+  "meta": {
+    "home": {
+      "title": "FinCalcHub — Free Financial Calculators & Economic Tools",
+      "description": "Free financial calculators: economic dashboard, dividend tracker, currency exchange, and compound interest calculator. Powered by FRED, Yahoo Finance, and live data."
+    },
+    "economy": {
+      "title": "Economic Indicators Dashboard — FinCalcHub",
+      "description": "Track US GDP, inflation, interest rates, and unemployment with live FRED data. Real-time economic indicators dashboard."
+    },
+    "dividends": {
+      "title": "Dividend Stock Tracker & Calendar — FinCalcHub",
+      "description": "Search dividend stocks, view yields, payout histories, and upcoming dividend payment calendars."
+    },
+    "exchange": {
+      "title": "Currency Exchange Calculator — 180 Currencies — FinCalcHub",
+      "description": "Convert between 180+ world currencies with live exchange rates. Free currency calculator updated hourly."
+    },
+    "compound": {
+      "title": "Compound Interest Calculator — FinCalcHub",
+      "description": "Calculate compound interest with interactive charts. See how your investment grows over time with different compounding frequencies."
+    },
+    "about": {
+      "title": "About FinCalcHub — Free Financial Tools",
+      "description": "Learn about FinCalcHub's mission to provide free, professional-grade financial tools powered by authoritative data sources."
+    },
+    "contact": {
+      "title": "Contact FinCalcHub",
+      "description": "Get in touch with the FinCalcHub team for questions, feedback, or support."
+    },
+    "privacy": {
+      "title": "Privacy Policy — FinCalcHub",
+      "description": "FinCalcHub's privacy policy covering GDPR, CCPA, cookies, and Google AdSense data practices."
+    },
+    "terms": {
+      "title": "Terms of Service — FinCalcHub",
+      "description": "FinCalcHub terms of service governing use of our free financial calculator tools."
+    }
+  }
+}

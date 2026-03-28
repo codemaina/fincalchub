@@ -1,0 +1,254 @@
+{
+  "nav": {
+    "economy": "经济",
+    "dividends": "股息",
+    "exchange": "汇率",
+    "compound": "复利",
+    "about": "关于",
+    "contact": "联系",
+    "toggleDark": "切换深色模式",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单"
+  },
+  "home": {
+    "hero": {
+      "title": "金融计算器和工具",
+      "subtitle": "专业级经济仪表板、股息跟踪器、货币换算器和复利计算器——完全免费。",
+      "ctaEconomy": "查看经济",
+      "ctaDividends": "跟踪股息",
+      "ctaExchange": "换算货币",
+      "ctaCompound": "计算增长"
+    },
+    "tools": {
+      "title": "我们的金融工具",
+      "subtitle": "做出明智财务决策所需的一切",
+      "economy": {
+        "title": "经济仪表板",
+        "description": "通过FRED API获取GDP、通胀、利率和失业率的实时数据。"
+      },
+      "dividends": {
+        "title": "股息跟踪器",
+        "description": "跟踪分红股票、收益率、派息历史和即将到来的支付日历。"
+      },
+      "exchange": {
+        "title": "货币换算",
+        "description": "180多种货币的实时汇率及历史趋势图表。"
+      },
+      "compound": {
+        "title": "复利计算",
+        "description": "通过互动图表和详细预测可视化复利的力量。"
+      }
+    },
+    "features": {
+      "title": "为什么选择FinCalcHub？",
+      "free": {
+        "title": "100%免费",
+        "description": "所有工具完全免费，无需注册。"
+      },
+      "realtime": {
+        "title": "实时数据",
+        "description": "由权威来源提供支持：FRED、Yahoo Finance和ExchangeRate-API。"
+      },
+      "global": {
+        "title": "全球覆盖",
+        "description": "支持180多种货币和7种语言的全球经济指标。"
+      },
+      "privacy": {
+        "title": "隐私优先",
+        "description": "无账户，除分析外无跟踪。您的数据始终属于您。"
+      }
+    },
+    "stats": {
+      "currencies": "支持的货币",
+      "indicators": "经济指标",
+      "languages": "语言",
+      "updates": "每小时更新"
+    }
+  },
+  "economy": {
+    "title": "经济指标仪表板",
+    "description": "实时跟踪美国主要经济指标。",
+    "gdp": "GDP增长率",
+    "inflation": "通胀率（CPI）",
+    "interestRate": "联邦基金利率",
+    "unemployment": "失业率",
+    "lastUpdated": "最后更新",
+    "source": "来源：FRED（联邦储备经济数据）",
+    "loading": "正在加载经济数据...",
+    "error": "加载经济数据失败，请重试。",
+    "percentChange": "% 同比变化",
+    "chartTitle": "历史趋势",
+    "noData": "暂无数据"
+  },
+  "dividends": {
+    "title": "股息股票跟踪器",
+    "description": "搜索和跟踪分红股票，包括收益率、派息历史和日历。",
+    "search": "搜索股票代码（如 AAPL、JNJ、KO）",
+    "searchBtn": "搜索",
+    "ticker": "代码",
+    "company": "公司",
+    "price": "价格",
+    "yield": "股息率",
+    "frequency": "频率",
+    "lastDividend": "最新股息",
+    "exDate": "除息日",
+    "payDate": "支付日",
+    "loading": "正在加载股息数据...",
+    "error": "加载数据失败，请检查股票代码。",
+    "noResults": "未找到该代码的股息数据。",
+    "calendar": {
+      "title": "即将到来的股息日历",
+      "subtitle": "未来30天热门股票的股息事件"
+    },
+    "history": {
+      "title": "股息历史",
+      "amount": "金额",
+      "date": "日期"
+    }
+  },
+  "exchange": {
+    "title": "货币换算计算器",
+    "description": "使用每小时更新的实时汇率在180多种世界货币之间进行换算。",
+    "amount": "金额",
+    "from": "从",
+    "to": "到",
+    "convert": "换算",
+    "result": "结果",
+    "rate": "汇率",
+    "lastUpdated": "汇率更新时间",
+    "swap": "交换货币",
+    "loading": "正在加载汇率...",
+    "error": "加载汇率失败，请重试。",
+    "popular": "热门货币",
+    "allCurrencies": "所有货币"
+  },
+  "compound": {
+    "title": "复利计算器",
+    "description": "计算您的投资如何通过复利增长。",
+    "principal": "初始投资",
+    "rate": "年利率（%）",
+    "years": "时间段（年）",
+    "frequency": "计息频率",
+    "frequencies": {
+      "annually": "每年",
+      "semiannually": "每半年",
+      "quarterly": "每季度",
+      "monthly": "每月",
+      "daily": "每日"
+    },
+    "contributions": "月定投",
+    "calculate": "计算",
+    "result": {
+      "finalAmount": "最终金额",
+      "totalInterest": "总利息收益",
+      "totalContributions": "总定投金额",
+      "initialInvestment": "初始投资"
+    },
+    "chart": {
+      "title": "随时间增长",
+      "year": "年",
+      "balance": "余额",
+      "principal": "本金",
+      "interest": "利息"
+    }
+  },
+  "about": {
+    "title": "关于FinCalcHub",
+    "description": "为全球投资者、学生和专业人士提供免费金融工具。",
+    "mission": {
+      "title": "我们的使命",
+      "body": "FinCalcHub提供由权威数据来源支持的免费专业级金融工具。"
+    },
+    "tools": {
+      "title": "我们的工具",
+      "body": "我们提供经济指标仪表板、股息股票跟踪器、支持180种货币的换算计算器和复利计算器。"
+    },
+    "data": {
+      "title": "数据来源",
+      "fred": "FRED（联邦储备经济数据）— 美国经济指标",
+      "yahoo": "Yahoo Finance — 股息股票数据",
+      "exchangerate": "ExchangeRate-API — 实时汇率（180+货币）"
+    },
+    "contact": {
+      "title": "联系我们",
+      "body": "有疑问或反馈？我们很乐意听取您的意见。",
+      "cta": "立即联系"
+    }
+  },
+  "contact": {
+    "title": "联系我们",
+    "description": "发送消息给我们，我们会尽快回复。",
+    "name": "您的姓名",
+    "email": "电子邮件地址",
+    "subject": "主题",
+    "message": "消息",
+    "send": "发送消息",
+    "success": "谢谢！您的消息已成功发送。",
+    "error": "发送消息失败，请重试。",
+    "required": "此字段为必填项",
+    "invalidEmail": "请输入有效的电子邮件地址"
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "description": "FinCalcHub如何收集、使用和保护您的信息。"
+  },
+  "terms": {
+    "title": "服务条款",
+    "description": "使用FinCalcHub的条款和条件。"
+  },
+  "cookie": {
+    "message": "我们使用Cookie来改善您的体验并通过Google AdSense提供个性化广告。继续使用即表示您同意我们使用Cookie。",
+    "accept": "全部接受",
+    "manage": "管理偏好"
+  },
+  "footer": {
+    "tagline": "人人皆可使用的免费金融工具。",
+    "tools": "工具",
+    "company": "公司",
+    "legal": "法律",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "contact": "联系",
+    "about": "关于",
+    "rights": "版权所有。",
+    "adDisclosure": "本站使用Google AdSense。广告帮助我们保持工具免费。"
+  },
+  "meta": {
+    "home": {
+      "title": "FinCalcHub — 免费金融计算器",
+      "description": "免费金融计算器：经济仪表板、股息跟踪器、货币换算和复利计算器。"
+    },
+    "economy": {
+      "title": "经济指标仪表板 — FinCalcHub",
+      "description": "使用FRED实时数据跟踪美国GDP、通胀、利率和失业率。"
+    },
+    "dividends": {
+      "title": "股息跟踪器 — FinCalcHub",
+      "description": "搜索分红股票，查看收益率、派息历史和日历。"
+    },
+    "exchange": {
+      "title": "货币换算计算器 — 180种货币 — FinCalcHub",
+      "description": "使用实时汇率在180多种世界货币之间换算。免费计算器每小时更新。"
+    },
+    "compound": {
+      "title": "复利计算器 — FinCalcHub",
+      "description": "使用互动图表计算复利。查看您的投资如何随时间增长。"
+    },
+    "about": {
+      "title": "关于FinCalcHub — 免费金融工具",
+      "description": "了解FinCalcHub提供免费专业级金融工具的使命。"
+    },
+    "contact": {
+      "title": "联系FinCalcHub",
+      "description": "就问题、反馈或支持与FinCalcHub团队取得联系。"
+    },
+    "privacy": {
+      "title": "隐私政策 — FinCalcHub",
+      "description": "FinCalcHub隐私政策涵盖GDPR、CCPA、Cookie和Google AdSense数据实践。"
+    },
+    "terms": {
+      "title": "服务条款 — FinCalcHub",
+      "description": "FinCalcHub服务条款，管理我们免费金融计算工具的使用。"
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "nav": {
+    "economy": "Economia",
+    "dividends": "Dividendos",
+    "exchange": "Cambio",
+    "compound": "Juros compostos",
+    "about": "Sobre",
+    "contact": "Contato",
+    "toggleDark": "Alternar modo escuro",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu"
+  },
+  "home": {
+    "hero": {
+      "title": "Calculadoras Financeiras e Ferramentas",
+      "subtitle": "Paineis economicos profissionais, rastreadores de dividendos, conversores de moeda e calculadoras de juros compostos — tudo gratis.",
+      "ctaEconomy": "Ver Economia",
+      "ctaDividends": "Rastrear Dividendos",
+      "ctaExchange": "Converter Moeda",
+      "ctaCompound": "Calcular Crescimento"
+    },
+    "tools": {
+      "title": "Nossas Ferramentas Financeiras",
+      "subtitle": "Tudo o que voce precisa para tomar decisoes financeiras informadas",
+      "economy": {
+        "title": "Painel Economico",
+        "description": "Dados em tempo real de PIB, inflacao, taxas de juros e desemprego via API FRED."
+      },
+      "dividends": {
+        "title": "Rastreador de Dividendos",
+        "description": "Rastreie acoes com dividendos, rendimentos, historicos de pagamento e calendarios."
+      },
+      "exchange": {
+        "title": "Cambio de Moedas",
+        "description": "Taxas de cambio em tempo real para mais de 180 moedas com graficos de tendencia historicos."
+      },
+      "compound": {
+        "title": "Juros Compostos",
+        "description": "Visualize o poder dos juros compostos com graficos interativos e projecoes detalhadas."
+      }
+    },
+    "features": {
+      "title": "Por que Escolher o FinCalcHub?",
+      "free": {
+        "title": "100% Gratis",
+        "description": "Todas as ferramentas sao completamente gratuitas sem necessidade de registro."
+      },
+      "realtime": {
+        "title": "Dados em Tempo Real",
+        "description": "Alimentado por fontes autorizadas: FRED, Yahoo Finance e ExchangeRate-API."
+      },
+      "global": {
+        "title": "Cobertura Global",
+        "description": "Mais de 180 moedas e indicadores economicos globais em 7 idiomas."
+      },
+      "privacy": {
+        "title": "Privacidade em Primeiro Lugar",
+        "description": "Sem contas, sem rastreamento alem de analytics. Seus dados permanecem seus."
+      }
+    },
+    "stats": {
+      "currencies": "Moedas Suportadas",
+      "indicators": "Indicadores Economicos",
+      "languages": "Idiomas",
+      "updates": "Atualizacoes por Hora"
+    }
+  },
+  "economy": {
+    "title": "Painel de Indicadores Economicos",
+    "description": "Acompanhe os principais indicadores economicos dos EUA em tempo real.",
+    "gdp": "Taxa de Crescimento do PIB",
+    "inflation": "Taxa de Inflacao (IPCA)",
+    "interestRate": "Taxa de Juros Federal",
+    "unemployment": "Taxa de Desemprego",
+    "lastUpdated": "Ultima atualizacao",
+    "source": "Fonte: FRED (Dados Economicos do Federal Reserve)",
+    "loading": "Carregando dados economicos...",
+    "error": "Falha ao carregar dados economicos. Por favor, tente novamente.",
+    "percentChange": "% Variacao Anual",
+    "chartTitle": "Tendencia Historica",
+    "noData": "Nenhum dado disponivel"
+  },
+  "dividends": {
+    "title": "Rastreador de Acoes com Dividendos",
+    "description": "Pesquise e rastreie acoes com dividendos com rendimento, historico e calendario.",
+    "search": "Pesquisar simbolo (ex. AAPL, JNJ, KO)",
+    "searchBtn": "Pesquisar",
+    "ticker": "Simbolo",
+    "company": "Empresa",
+    "price": "Preco",
+    "yield": "Rendimento",
+    "frequency": "Frequencia",
+    "lastDividend": "Ultimo Dividendo",
+    "exDate": "Data Ex-Dividendo",
+    "payDate": "Data de Pagamento",
+    "loading": "Carregando dados de dividendos...",
+    "error": "Falha ao carregar os dados. Verifique o simbolo.",
+    "noResults": "Nenhum dado de dividendo encontrado para este simbolo.",
+    "calendar": {
+      "title": "Calendario de Dividendos Proximos",
+      "subtitle": "Eventos de dividendos para acoes populares nos proximos 30 dias"
+    },
+    "history": {
+      "title": "Historico de Dividendos",
+      "amount": "Valor",
+      "date": "Data"
+    }
+  },
+  "exchange": {
+    "title": "Calculadora de Cambio",
+    "description": "Converta entre mais de 180 moedas mundiais com taxas de cambio em tempo real atualizadas por hora.",
+    "amount": "Valor",
+    "from": "De",
+    "to": "Para",
+    "convert": "Converter",
+    "result": "Resultado",
+    "rate": "Taxa de Cambio",
+    "lastUpdated": "Taxas atualizadas",
+    "swap": "Trocar moedas",
+    "loading": "Carregando taxas de cambio...",
+    "error": "Falha ao carregar as taxas. Por favor, tente novamente.",
+    "popular": "Moedas Populares",
+    "allCurrencies": "Todas as Moedas"
+  },
+  "compound": {
+    "title": "Calculadora de Juros Compostos",
+    "description": "Calcule como seu investimento cresce com o poder dos juros compostos.",
+    "principal": "Investimento Inicial",
+    "rate": "Taxa de Juros Anual (%)",
+    "years": "Periodo de Tempo (Anos)",
+    "frequency": "Frequencia de Capitalizacao",
+    "frequencies": {
+      "annually": "Anualmente",
+      "semiannually": "Semestralmente",
+      "quarterly": "Trimestralmente",
+      "monthly": "Mensalmente",
+      "daily": "Diariamente"
+    },
+    "contributions": "Contribuicao Mensal",
+    "calculate": "Calcular",
+    "result": {
+      "finalAmount": "Valor Final",
+      "totalInterest": "Juros Totais Ganhos",
+      "totalContributions": "Contribuicoes Totais",
+      "initialInvestment": "Investimento Inicial"
+    },
+    "chart": {
+      "title": "Crescimento ao Longo do Tempo",
+      "year": "Ano",
+      "balance": "Saldo",
+      "principal": "Capital",
+      "interest": "Juros"
+    }
+  },
+  "about": {
+    "title": "Sobre o FinCalcHub",
+    "description": "Ferramentas financeiras gratuitas para investidores, estudantes e profissionais de todo o mundo.",
+    "mission": {
+      "title": "Nossa Missao",
+      "body": "O FinCalcHub fornece ferramentas financeiras gratuitas de qualidade profissional alimentadas por fontes de dados autorizadas."
+    },
+    "tools": {
+      "title": "Nossas Ferramentas",
+      "body": "Oferecemos um painel de indicadores economicos, um rastreador de acoes com dividendos, uma calculadora de cambio para 180 moedas e uma calculadora de juros compostos."
+    },
+    "data": {
+      "title": "Fontes de Dados",
+      "fred": "FRED (Dados Economicos do Federal Reserve) para indicadores economicos dos EUA",
+      "yahoo": "Yahoo Finance para dados de acoes com dividendos",
+      "exchangerate": "ExchangeRate-API para taxas de cambio em tempo real (180+ moedas)"
+    },
+    "contact": {
+      "title": "Entre em Contato",
+      "body": "Tem perguntas ou feedback? Adoraramos ouvir de voce.",
+      "cta": "Entrar em Contato"
+    }
+  },
+  "contact": {
+    "title": "Entre em Contato",
+    "description": "Envie-nos uma mensagem e responderemos o mais breve possivel.",
+    "name": "Seu Nome",
+    "email": "Endereco de Email",
+    "subject": "Assunto",
+    "message": "Mensagem",
+    "send": "Enviar Mensagem",
+    "success": "Obrigado! Sua mensagem foi enviada com sucesso.",
+    "error": "Falha ao enviar mensagem. Por favor, tente novamente.",
+    "required": "Este campo e obrigatorio",
+    "invalidEmail": "Por favor, insira um endereco de email valido"
+  },
+  "privacy": {
+    "title": "Politica de Privacidade",
+    "description": "Como o FinCalcHub coleta, usa e protege suas informacoes."
+  },
+  "terms": {
+    "title": "Termos de Servico",
+    "description": "Termos e condicoes para o uso do FinCalcHub."
+  },
+  "cookie": {
+    "message": "Usamos cookies para melhorar sua experiencia e exibir anuncios personalizados via Google AdSense. Ao continuar, voce concorda com o uso de cookies.",
+    "accept": "Aceitar Tudo",
+    "manage": "Gerenciar Preferencias"
+  },
+  "footer": {
+    "tagline": "Ferramentas financeiras gratuitas para todos.",
+    "tools": "Ferramentas",
+    "company": "Empresa",
+    "legal": "Legal",
+    "privacy": "Politica de Privacidade",
+    "terms": "Termos de Servico",
+    "contact": "Contato",
+    "about": "Sobre",
+    "rights": "Todos os direitos reservados.",
+    "adDisclosure": "Este site usa Google AdSense. Os anuncios ajudam a manter nossas ferramentas gratuitas."
+  },
+  "meta": {
+    "home": {
+      "title": "FinCalcHub — Calculadoras Financeiras Gratuitas",
+      "description": "Calculadoras financeiras gratuitas: painel economico, rastreador de dividendos, cambio de moedas e calculadora de juros compostos."
+    },
+    "economy": {
+      "title": "Painel de Indicadores Economicos — FinCalcHub",
+      "description": "Acompanhe o PIB, inflacao, taxas de juros e desemprego dos EUA com dados FRED em tempo real."
+    },
+    "dividends": {
+      "title": "Rastreador de Dividendos — FinCalcHub",
+      "description": "Pesquise acoes com dividendos, veja rendimentos, historicos de pagamento e calendarios."
+    },
+    "exchange": {
+      "title": "Calculadora de Cambio — 180 Moedas — FinCalcHub",
+      "description": "Converta entre 180+ moedas mundiais com taxas de cambio em tempo real. Calculadora gratuita atualizada por hora."
+    },
+    "compound": {
+      "title": "Calculadora de Juros Compostos — FinCalcHub",
+      "description": "Calcule juros compostos com graficos interativos. Veja como seu investimento cresce ao longo do tempo."
+    },
+    "about": {
+      "title": "Sobre o FinCalcHub — Ferramentas Financeiras Gratuitas",
+      "description": "Conheca a missao do FinCalcHub de fornecer ferramentas financeiras gratuitas de qualidade profissional."
+    },
+    "contact": {
+      "title": "Contatar FinCalcHub",
+      "description": "Entre em contato com a equipe do FinCalcHub para perguntas, feedback ou suporte."
+    },
+    "privacy": {
+      "title": "Politica de Privacidade — FinCalcHub",
+      "description": "Politica de privacidade do FinCalcHub cobrindo GDPR, CCPA, cookies e praticas de dados do Google AdSense."
+    },
+    "terms": {
+      "title": "Termos de Servico — FinCalcHub",
+      "description": "Termos de servico do FinCalcHub que regem o uso de nossas ferramentas gratuitas de calculo financeiro."
+    }
+  }
+}

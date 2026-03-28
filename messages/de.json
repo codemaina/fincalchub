@@ -1,0 +1,254 @@
+{
+  "nav": {
+    "economy": "Wirtschaft",
+    "dividends": "Dividenden",
+    "exchange": "Wahrung",
+    "compound": "Zinseszins",
+    "about": "Uber uns",
+    "contact": "Kontakt",
+    "toggleDark": "Dunkelmodus umschalten",
+    "openMenu": "Menu offnen",
+    "closeMenu": "Menu schliessen"
+  },
+  "home": {
+    "hero": {
+      "title": "Finanzrechner und Werkzeuge",
+      "subtitle": "Professionelle Wirtschafts-Dashboards, Dividenden-Tracker, Wahrungsrechner und Zinseszinsrechner — alles kostenlos.",
+      "ctaEconomy": "Wirtschaft ansehen",
+      "ctaDividends": "Dividenden verfolgen",
+      "ctaExchange": "Wahrung umrechnen",
+      "ctaCompound": "Wachstum berechnen"
+    },
+    "tools": {
+      "title": "Unsere Finanztools",
+      "subtitle": "Alles was Sie fur fundierte Finanzentscheidungen benotigen",
+      "economy": {
+        "title": "Wirtschafts-Dashboard",
+        "description": "Echtzeit-BIP, Inflation, Zinsen und Arbeitslosigkeit uber die FRED-API."
+      },
+      "dividends": {
+        "title": "Dividenden-Tracker",
+        "description": "Dividendenaktien, Renditen, Ausschuttungshistorien und Zahlungskalender verfolgen."
+      },
+      "exchange": {
+        "title": "Wahrungsrechner",
+        "description": "Live-Wechselkurse fur uber 180 Wahrungen mit historischen Trenddiagrammen."
+      },
+      "compound": {
+        "title": "Zinseszins",
+        "description": "Die Kraft des Zinseszinses mit interaktiven Diagrammen und Projektionen visualisieren."
+      }
+    },
+    "features": {
+      "title": "Warum FinCalcHub wahlen?",
+      "free": {
+        "title": "100% Kostenlos",
+        "description": "Alle Tools sind vollig kostenlos ohne Registrierung."
+      },
+      "realtime": {
+        "title": "Echtzeit-Daten",
+        "description": "Betrieben von autorisierten Quellen: FRED, Yahoo Finance und ExchangeRate-API."
+      },
+      "global": {
+        "title": "Globale Abdeckung",
+        "description": "Uber 180 Wahrungen und globale Wirtschaftsindikatoren in 7 Sprachen."
+      },
+      "privacy": {
+        "title": "Datenschutz zuerst",
+        "description": "Keine Konten, kein Tracking uber Analysen hinaus. Ihre Daten bleiben Ihre."
+      }
+    },
+    "stats": {
+      "currencies": "Unterstuzte Wahrungen",
+      "indicators": "Wirtschaftsindikatoren",
+      "languages": "Sprachen",
+      "updates": "Stundliche Aktualisierungen"
+    }
+  },
+  "economy": {
+    "title": "Dashboard fur Wirtschaftsindikatoren",
+    "description": "Wichtige US-Wirtschaftsindikatoren in Echtzeit verfolgen.",
+    "gdp": "BIP-Wachstumsrate",
+    "inflation": "Inflationsrate (VPI)",
+    "interestRate": "Leitzins",
+    "unemployment": "Arbeitslosenquote",
+    "lastUpdated": "Zuletzt aktualisiert",
+    "source": "Quelle: FRED (Federal Reserve Wirtschaftsdaten)",
+    "loading": "Wirtschaftsdaten werden geladen...",
+    "error": "Wirtschaftsdaten konnten nicht geladen werden. Bitte erneut versuchen.",
+    "percentChange": "% Jahresveranderung",
+    "chartTitle": "Historischer Trend",
+    "noData": "Keine Daten verfugbar"
+  },
+  "dividends": {
+    "title": "Dividendenaktien-Tracker",
+    "description": "Dividendenaktien suchen und verfolgen mit Rendite, Verlauf und Kalender.",
+    "search": "Tickersymbol suchen (z.B. AAPL, JNJ, KO)",
+    "searchBtn": "Suchen",
+    "ticker": "Symbol",
+    "company": "Unternehmen",
+    "price": "Preis",
+    "yield": "Dividendenrendite",
+    "frequency": "Haufigkeit",
+    "lastDividend": "Letzte Dividende",
+    "exDate": "Ex-Dividendentag",
+    "payDate": "Zahlungsdatum",
+    "loading": "Dividendendaten werden geladen...",
+    "error": "Daten konnten nicht geladen werden. Bitte Tickersymbol pruefen.",
+    "noResults": "Keine Dividendendaten fur dieses Symbol gefunden.",
+    "calendar": {
+      "title": "Kommender Dividendenkalender",
+      "subtitle": "Dividendenereignisse fur beliebte Aktien in den nachsten 30 Tagen"
+    },
+    "history": {
+      "title": "Dividendenhistorie",
+      "amount": "Betrag",
+      "date": "Datum"
+    }
+  },
+  "exchange": {
+    "title": "Wahrungsrechner",
+    "description": "Zwischen uber 180 Weltwashrungen mit stundlich aktualisierten Livekursen umrechnen.",
+    "amount": "Betrag",
+    "from": "Von",
+    "to": "Nach",
+    "convert": "Umrechnen",
+    "result": "Ergebnis",
+    "rate": "Wechselkurs",
+    "lastUpdated": "Kurse aktualisiert",
+    "swap": "Wahrungen tauschen",
+    "loading": "Wechselkurse werden geladen...",
+    "error": "Wechselkurse konnten nicht geladen werden. Bitte erneut versuchen.",
+    "popular": "Beliebte Wahrungen",
+    "allCurrencies": "Alle Wahrungen"
+  },
+  "compound": {
+    "title": "Zinseszinsrechner",
+    "description": "Berechnen Sie, wie Ihre Investition mit dem Zinseszins wachst.",
+    "principal": "Anfangsinvestition",
+    "rate": "Jahrlicher Zinssatz (%)",
+    "years": "Zeitraum (Jahre)",
+    "frequency": "Verzinsungshaufigkeit",
+    "frequencies": {
+      "annually": "Jahrlich",
+      "semiannually": "Halbjahrlich",
+      "quarterly": "Vierteljahrlich",
+      "monthly": "Monatlich",
+      "daily": "Taglich"
+    },
+    "contributions": "Monatlicher Beitrag",
+    "calculate": "Berechnen",
+    "result": {
+      "finalAmount": "Endbetrag",
+      "totalInterest": "Gesamtzinsen",
+      "totalContributions": "Gesamtbeitrage",
+      "initialInvestment": "Anfangsinvestition"
+    },
+    "chart": {
+      "title": "Wachstum uber die Zeit",
+      "year": "Jahr",
+      "balance": "Kontostand",
+      "principal": "Kapital",
+      "interest": "Zinsen"
+    }
+  },
+  "about": {
+    "title": "Uber FinCalcHub",
+    "description": "Kostenlose Finanztools fur Investoren, Studenten und Fachleute weltweit.",
+    "mission": {
+      "title": "Unsere Mission",
+      "body": "FinCalcHub bietet kostenlose Finanztools in professioneller Qualitat, die von autorisierten Datenquellen betrieben werden."
+    },
+    "tools": {
+      "title": "Unsere Tools",
+      "body": "Wir bieten ein Wirtschaftsindikatoren-Dashboard, einen Dividendenaktien-Tracker, einen Wahrungsrechner fur 180 Wahrungen und einen Zinseszinsrechner."
+    },
+    "data": {
+      "title": "Datenquellen",
+      "fred": "FRED (Federal Reserve Wirtschaftsdaten) fur US-Wirtschaftsindikatoren",
+      "yahoo": "Yahoo Finance fur Dividendenaktiendaten",
+      "exchangerate": "ExchangeRate-API fur Live-Wechselkurse (180+ Wahrungen)"
+    },
+    "contact": {
+      "title": "Kontaktieren Sie uns",
+      "body": "Haben Sie Fragen oder Feedback? Wir freuen uns von Ihnen zu horen.",
+      "cta": "Kontakt aufnehmen"
+    }
+  },
+  "contact": {
+    "title": "Kontaktieren Sie uns",
+    "description": "Senden Sie uns eine Nachricht und wir werden uns so schnell wie moglich bei Ihnen melden.",
+    "name": "Ihr Name",
+    "email": "E-Mail-Adresse",
+    "subject": "Betreff",
+    "message": "Nachricht",
+    "send": "Nachricht senden",
+    "success": "Danke! Ihre Nachricht wurde erfolgreich gesendet.",
+    "error": "Nachricht konnte nicht gesendet werden. Bitte erneut versuchen.",
+    "required": "Dieses Feld ist erforderlich",
+    "invalidEmail": "Bitte geben Sie eine gultige E-Mail-Adresse ein"
+  },
+  "privacy": {
+    "title": "Datenschutzrichtlinie",
+    "description": "Wie FinCalcHub Ihre Informationen sammelt, verwendet und schutzt."
+  },
+  "terms": {
+    "title": "Nutzungsbedingungen",
+    "description": "Allgemeine Geschaftsbedingungen fur die Nutzung von FinCalcHub."
+  },
+  "cookie": {
+    "message": "Wir verwenden Cookies, um Ihre Erfahrung zu verbessern und personalisierte Werbung uber Google AdSense zu schalten. Durch die weitere Nutzung stimmen Sie unserer Cookie-Verwendung zu.",
+    "accept": "Alle akzeptieren",
+    "manage": "Einstellungen verwalten"
+  },
+  "footer": {
+    "tagline": "Kostenlose Finanztools fur alle.",
+    "tools": "Tools",
+    "company": "Unternehmen",
+    "legal": "Rechtliches",
+    "privacy": "Datenschutzrichtlinie",
+    "terms": "Nutzungsbedingungen",
+    "contact": "Kontakt",
+    "about": "Uber uns",
+    "rights": "Alle Rechte vorbehalten.",
+    "adDisclosure": "Diese Website verwendet Google AdSense. Werbung hilft, unsere Tools kostenlos zu halten."
+  },
+  "meta": {
+    "home": {
+      "title": "FinCalcHub — Kostenlose Finanzrechner",
+      "description": "Kostenlose Finanzrechner: Wirtschafts-Dashboard, Dividenden-Tracker, Wahrungsrechner und Zinseszinsrechner."
+    },
+    "economy": {
+      "title": "Dashboard fur Wirtschaftsindikatoren — FinCalcHub",
+      "description": "US-BIP, Inflation, Zinsen und Arbeitslosigkeit mit Live-FRED-Daten verfolgen."
+    },
+    "dividends": {
+      "title": "Dividenden-Tracker — FinCalcHub",
+      "description": "Dividendenaktien suchen, Renditen und Zahlungshistorien anzeigen."
+    },
+    "exchange": {
+      "title": "Wahrungsrechner — 180 Wahrungen — FinCalcHub",
+      "description": "Zwischen 180+ Weltwashrungen mit Live-Wechselkursen umrechnen. Kostenloser Rechner stundlich aktualisiert."
+    },
+    "compound": {
+      "title": "Zinseszinsrechner — FinCalcHub",
+      "description": "Zinseszins mit interaktiven Diagrammen berechnen. Sehen Sie, wie Ihre Investition wachst."
+    },
+    "about": {
+      "title": "Uber FinCalcHub — Kostenlose Finanztools",
+      "description": "Erfahren Sie mehr uber die Mission von FinCalcHub, kostenlose Finanztools in professioneller Qualitat bereitzustellen."
+    },
+    "contact": {
+      "title": "FinCalcHub kontaktieren",
+      "description": "Nehmen Sie Kontakt mit dem FinCalcHub-Team fur Fragen, Feedback oder Support auf."
+    },
+    "privacy": {
+      "title": "Datenschutzrichtlinie — FinCalcHub",
+      "description": "FinCalcHub Datenschutzrichtlinie umfasst DSGVO, CCPA, Cookies und Google AdSense Datenpraktiken."
+    },
+    "terms": {
+      "title": "Nutzungsbedingungen — FinCalcHub",
+      "description": "FinCalcHub Nutzungsbedingungen fur die Verwendung unserer kostenlosen Finanzrechner-Tools."
+    }
+  }
+}
