@@ -2,6 +2,7 @@ import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
 import CompoundClient from "./CompoundClient";
 import AdSlot from "@/components/AdSlot";
+import ErrorBoundary from "@/components/ErrorBoundary";
 
 export const dynamic = "force-static";
 
@@ -38,7 +39,9 @@ export default async function CompoundPage({
 
       <div style={{ display: "flex", gap: "2rem", alignItems: "flex-start", flexWrap: "wrap" }}>
         <div style={{ flex: "1 1 640px", minWidth: 0 }}>
-          <CompoundClient />
+          <ErrorBoundary>
+            <CompoundClient />
+          </ErrorBoundary>
           <div style={{ marginTop: "2rem" }}>
             <AdSlot id="compound-below-chart" />
           </div>

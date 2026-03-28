@@ -2,8 +2,26 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
+import dynamic from "next/dynamic";
 import type { DividendStock } from "@/lib/dividends";
 import { getMockDividendHistory } from "@/lib/dividendHistory";
+
+const ResponsiveContainer = dynamic(
+  () => import("recharts").then((m) => m.ResponsiveContainer),
+  { ssr: false }
+);
+const BarChart = dynamic(
+  () => import("recharts").then((m) => m.BarChart),
+  { ssr: false }
+);
+const Bar = dynamic(() => import("recharts").then((m) => m.Bar), { ssr: false });
+const XAxis = dynamic(() => import("recharts").then((m) => m.XAxis), { ssr: false });
+const YAxis = dynamic(() => import("recharts").then((m) => m.YAxis), { ssr: false });
+const Tooltip = dynamic(() => import("recharts").then((m) => m.Tooltip), { ssr: false });
+const CartesianGrid = dynamic(
+  () => import("recharts").then((m) => m.CartesianGrid),
+  { ssr: false }
+);
 
 interface DividendsClientProps {
   initialStocks: DividendStock[];
@@ -20,7 +38,6 @@ export default function DividendsClient({ initialStocks }: DividendsClientProps)
   const handleSearch = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!search.trim()) return;
-
     setLoading(true);
     setError("");
     try {
@@ -45,7 +62,10 @@ export default function DividendsClient({ initialStocks }: DividendsClientProps)
   return (
     <div>
       {/* Search */}
-      <form onSubmit={handleSearch} style={{ display: "flex", gap: "0.75rem", marginBottom: "1.5rem", flexWrap: "wrap" }}>
+      <form
+        onSubmit={handleSearch}
+        style={{ display: "flex", gap: "0.75rem", marginBottom: "1.5rem", flexWrap: "wrap" }}
+      >
         <input
           type="text"
           value={search}
@@ -74,6 +94,7 @@ export default function DividendsClient({ initialStocks }: DividendsClientProps)
             fontWeight: 600,
             fontSize: "0.9375rem",
             minHeight: "44px",
+            cursor: "pointer",
             opacity: loading ? 0.7 : 1,
           }}
         >
@@ -82,7 +103,16 @@ export default function DividendsClient({ initialStocks }: DividendsClientProps)
       </form>
 
       {error && (
-        <div style={{ color: "#ef4444", fontSize: "0.875rem", marginBottom: "1rem", padding: "0.75rem 1rem", backgroundColor: "rgba(239,68,68,0.1)", borderRadius: "0.5rem" }}>
+        <div
+          style={{
+            color: "#ef4444",
+            fontSize: "0.875rem",
+            marginBottom: "1rem",
+            padding: "0.75rem 1rem",
+            backgroundColor: "rgba(239,68,68,0.1)",
+            borderRadius: "0.5rem",
+          }}
+        >
           {error}
         </div>
       )}
@@ -101,32 +131,39 @@ export default function DividendsClient({ initialStocks }: DividendsClientProps)
           <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.875rem" }}>
             <thead>
               <tr style={{ backgroundColor: "var(--surface2)" }}>
-                {[t("ticker"), t("company"), t("price"), t("yield"), t("lastDividend"), t("exDate")].map((header) => (
-                  <th
-                    key={header}
-                    style={{
-                      padding: "0.75rem 1rem",
-                      textAlign: "left",
-                      fontWeight: 600,
-                      color: "var(--muted)",
-                      whiteSpace: "nowrap",
-                      fontSize: "0.8125rem",
-                    }}
-                  >
-                    {header}
-                  </th>
-                ))}
+                {[t("ticker"), t("company"), t("price"), t("yield"), t("lastDividend"), t("exDate")].map(
+                  (header) => (
+                    <th
+                      key={header}
+                      style={{
+                        padding: "0.75rem 1rem",
+                        textAlign: "left",
+                        fontWeight: 600,
+                        color: "var(--muted)",
+                        whiteSpace: "nowrap",
+                        fontSize: "0.8125rem",
+                      }}
+                    >
+                      {header}
+                    </th>
+                  )
+                )}
               </tr>
             </thead>
             <tbody>
               {stocks.map((stock) => (
                 <tr
                   key={stock.ticker}
-                  onClick={() => setSelectedTicker(selectedTicker === stock.ticker ? null : stock.ticker)}
+                  onClick={() =>
+                    setSelectedTicker(selectedTicker === stock.ticker ? null : stock.ticker)
+                  }
                   style={{
                     borderTop: "1px solid var(--border)",
                     cursor: "pointer",
-                    backgroundColor: selectedTicker === stock.ticker ? "rgba(245,158,11,0.06)" : "transparent",
+                    backgroundColor:
+                      selectedTicker === stock.ticker
+                        ? "rgba(245,158,11,0.06)"
+                        : "transparent",
                     transition: "background-color 0.15s",
                   }}
                 >
@@ -155,7 +192,7 @@ export default function DividendsClient({ initialStocks }: DividendsClientProps)
         </div>
       </div>
 
-      {/* Dividend history */}
+      {/* Dividend history chart */}
       {selectedTicker && historyData.length > 0 && (
         <div
           style={{
@@ -166,29 +203,41 @@ export default function DividendsClient({ initialStocks }: DividendsClientProps)
             marginBottom: "2rem",
           }}
         >
-          <h3 style={{ fontWeight: 600, marginBottom: "1rem" }}>
+          <h3 style={{ fontWeight: 600, marginBottom: "1.25rem" }}>
             {t("history.title")} — {selectedTicker}
           </h3>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem" }}>
-            {historyData.map((item) => (
-              <div
-                key={item.date}
-                style={{
-                  backgroundColor: "var(--surface2)",
-                  borderRadius: "0.5rem",
-                  padding: "0.75rem 1rem",
-                  textAlign: "center",
-                  minWidth: "100px",
-                }}
+          <div style={{ width: "100%", height: 220 }}>
+            <ResponsiveContainer width="100%" height="100%">
+              <BarChart
+                data={historyData}
+                margin={{ top: 5, right: 10, left: -10, bottom: 5 }}
               >
-                <div style={{ fontSize: "1rem", fontWeight: 700, color: "var(--accent2)" }}>
-                  ${item.amount.toFixed(4)}
-                </div>
-                <div style={{ fontSize: "0.75rem", color: "var(--muted)", marginTop: "0.25rem" }}>
-                  {item.date}
-                </div>
-              </div>
-            ))}
+                <CartesianGrid strokeDasharray="3 3" stroke="rgba(128,128,128,0.15)" />
+                <XAxis
+                  dataKey="date"
+                  tick={{ fontSize: 10, fill: "var(--muted)" }}
+                  tickLine={false}
+                  tickFormatter={(v: string) => v.slice(0, 7)}
+                />
+                <YAxis
+                  tick={{ fontSize: 10, fill: "var(--muted)" }}
+                  tickLine={false}
+                  tickFormatter={(v: number) => `$${v.toFixed(3)}`}
+                  width={60}
+                />
+                <Tooltip
+                  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+                  formatter={(value: any) => [`$${Number(value ?? 0).toFixed(4)}`, t("history.amount")]}
+                  contentStyle={{
+                    backgroundColor: "var(--surface)",
+                    border: "1px solid var(--border)",
+                    borderRadius: "0.5rem",
+                    fontSize: "0.8125rem",
+                  }}
+                />
+                <Bar dataKey="amount" fill="var(--accent2)" radius={[4, 4, 0, 0]} />
+              </BarChart>
+            </ResponsiveContainer>
           </div>
         </div>
       )}
@@ -203,26 +252,54 @@ export default function DividendsClient({ initialStocks }: DividendsClientProps)
         }}
       >
         <h3 style={{ fontWeight: 600, marginBottom: "0.5rem" }}>{t("calendar.title")}</h3>
-        <p style={{ color: "var(--muted)", fontSize: "0.875rem", marginBottom: "1.25rem" }}>
+        <p
+          style={{
+            color: "var(--muted)",
+            fontSize: "0.875rem",
+            marginBottom: "1.25rem",
+          }}
+        >
           {t("calendar.subtitle")}
         </p>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(200px, 1fr))", gap: "0.75rem" }}>
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fill, minmax(200px, 1fr))",
+            gap: "0.75rem",
+          }}
+        >
           {stocks.slice(0, 6).map((stock) => (
-            <div
+            <button
               key={stock.ticker}
+              onClick={() =>
+                setSelectedTicker(selectedTicker === stock.ticker ? null : stock.ticker)
+              }
               style={{
-                backgroundColor: "var(--surface2)",
+                backgroundColor:
+                  selectedTicker === stock.ticker
+                    ? "rgba(245,158,11,0.1)"
+                    : "var(--surface2)",
+                border: `1px solid ${
+                  selectedTicker === stock.ticker ? "var(--accent2)" : "transparent"
+                }`,
                 borderRadius: "0.5rem",
                 padding: "0.875rem",
+                textAlign: "left",
+                cursor: "pointer",
+                transition: "background-color 0.15s, border-color 0.15s",
               }}
             >
               <div style={{ fontWeight: 700, color: "var(--accent2)" }}>{stock.ticker}</div>
-              <div style={{ fontSize: "0.875rem", color: "var(--muted)", marginTop: "0.25rem" }}>{stock.company}</div>
+              <div style={{ fontSize: "0.875rem", color: "var(--muted)", marginTop: "0.25rem" }}>
+                {stock.company}
+              </div>
               <div style={{ marginTop: "0.5rem", fontSize: "0.875rem" }}>
                 <span style={{ color: "var(--text)" }}>${stock.lastDividend.toFixed(4)}</span>
-                <span style={{ color: "var(--muted)", marginLeft: "0.5rem" }}>{stock.exDate ?? "—"}</span>
+                <span style={{ color: "var(--muted)", marginLeft: "0.5rem" }}>
+                  {stock.exDate ?? "—"}
+                </span>
               </div>
-            </div>
+            </button>
           ))}
         </div>
       </div>

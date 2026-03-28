@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { getExchangeRates, CURRENCY_NAMES } from "@/lib/exchange";
 import AdSlot from "@/components/AdSlot";
 import ExchangeClient from "./ExchangeClient";
+import ErrorBoundary from "@/components/ErrorBoundary";
 
 export const revalidate = 3600;
 
@@ -38,12 +39,14 @@ export default async function ExchangePage({
         <p style={{ color: "var(--muted)" }}>{t("description")}</p>
       </div>
 
-      <ExchangeClient
-        initialRates={ratesData.rates}
-        initialBase={ratesData.base}
-        lastUpdated={ratesData.lastUpdated}
-        currencyNames={CURRENCY_NAMES}
-      />
+      <ErrorBoundary>
+        <ExchangeClient
+          initialRates={ratesData.rates}
+          initialBase={ratesData.base}
+          lastUpdated={ratesData.lastUpdated}
+          currencyNames={CURRENCY_NAMES}
+        />
+      </ErrorBoundary>
 
       <div style={{ marginTop: "2rem" }}>
         <AdSlot id="exchange-below-calculator" />

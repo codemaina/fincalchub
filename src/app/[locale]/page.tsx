@@ -22,33 +22,48 @@ export async function generateMetadata({
       type: "website",
       url: `https://fincalchub.com/${locale}`,
     },
+    alternates: {
+      canonical: `https://fincalchub.com/${locale}`,
+    },
   };
 }
 
 function HeroSection({ locale }: { locale: string }) {
   const t = useTranslations("home.hero");
-  const tNav = useTranslations("nav");
 
   return (
     <section
       style={{
-        background: "linear-gradient(135deg, var(--accent) 0%, #0f2a4a 50%, var(--bg) 100%)",
+        background: "linear-gradient(135deg, var(--accent) 0%, #0f2a4a 60%, #0a0f1e 100%)",
         padding: "5rem 1rem 4rem",
         position: "relative",
         overflow: "hidden",
       }}
     >
-      {/* Glassmorphism accent */}
+      {/* Glassmorphism orbs */}
       <div
         style={{
           position: "absolute",
-          top: "-50%",
-          right: "-20%",
-          width: "600px",
-          height: "600px",
+          top: "-30%",
+          right: "-10%",
+          width: "500px",
+          height: "500px",
           borderRadius: "50%",
-          background: "rgba(245, 158, 11, 0.08)",
+          background: "rgba(245,158,11,0.07)",
           filter: "blur(80px)",
+          pointerEvents: "none",
+        }}
+      />
+      <div
+        style={{
+          position: "absolute",
+          bottom: "-20%",
+          left: "10%",
+          width: "300px",
+          height: "300px",
+          borderRadius: "50%",
+          background: "rgba(59,130,246,0.08)",
+          filter: "blur(60px)",
           pointerEvents: "none",
         }}
       />
@@ -60,13 +75,30 @@ function HeroSection({ locale }: { locale: string }) {
           position: "relative",
         }}
       >
+        <div
+          style={{
+            display: "inline-block",
+            backgroundColor: "rgba(245,158,11,0.15)",
+            color: "#f59e0b",
+            border: "1px solid rgba(245,158,11,0.3)",
+            borderRadius: "999px",
+            padding: "0.35rem 1rem",
+            fontSize: "0.8125rem",
+            fontWeight: 600,
+            marginBottom: "1.5rem",
+            letterSpacing: "0.03em",
+          }}
+        >
+          FREE — No Registration Required
+        </div>
         <h1
           style={{
-            fontSize: "clamp(2rem, 5vw, 3.5rem)",
+            fontSize: "clamp(2rem, 5vw, 3.75rem)",
             fontWeight: 800,
             color: "#fff",
-            lineHeight: 1.2,
+            lineHeight: 1.15,
             marginBottom: "1.5rem",
+            letterSpacing: "-0.02em",
           }}
         >
           {t("title")}
@@ -74,9 +106,10 @@ function HeroSection({ locale }: { locale: string }) {
         <p
           style={{
             fontSize: "clamp(1rem, 2vw, 1.25rem)",
-            color: "rgba(255,255,255,0.8)",
-            maxWidth: "640px",
+            color: "rgba(255,255,255,0.75)",
+            maxWidth: "600px",
             margin: "0 auto 2.5rem",
+            lineHeight: 1.7,
           }}
         >
           {t("subtitle")}
@@ -99,18 +132,19 @@ function HeroSection({ locale }: { locale: string }) {
               key={href}
               href={href}
               style={{
-                padding: "0.75rem 1.5rem",
-                borderRadius: "0.5rem",
+                padding: "0.8125rem 1.625rem",
+                borderRadius: "0.625rem",
                 fontWeight: 600,
                 fontSize: "0.9375rem",
                 textDecoration: "none",
-                minHeight: "44px",
+                minHeight: "48px",
                 display: "inline-flex",
                 alignItems: "center",
-                backgroundColor: primary ? "var(--accent2)" : "rgba(255,255,255,0.1)",
+                backgroundColor: primary ? "#f59e0b" : "rgba(255,255,255,0.1)",
                 color: primary ? "#000" : "#fff",
-                border: primary ? "none" : "1px solid rgba(255,255,255,0.3)",
-                transition: "transform 0.15s, opacity 0.15s",
+                border: primary ? "none" : "1px solid rgba(255,255,255,0.25)",
+                transition: "opacity 0.15s, transform 0.15s",
+                cursor: "pointer",
               }}
             >
               {label}
@@ -129,42 +163,50 @@ function ToolsSection({ locale }: { locale: string }) {
     {
       key: "economy",
       href: `/${locale}/economy`,
+      badge: "FRED API",
       icon: (
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-          <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75">
+          <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
         </svg>
       ),
+      color: "#3b82f6",
     },
     {
       key: "dividends",
       href: `/${locale}/dividends`,
+      badge: "Yahoo Finance",
       icon: (
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-          <line x1="12" y1="1" x2="12" y2="23"/>
-          <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75">
+          <line x1="12" y1="1" x2="12" y2="23" />
+          <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
         </svg>
       ),
+      color: "#10b981",
     },
     {
       key: "exchange",
       href: `/${locale}/exchange`,
+      badge: "180+ Currencies",
       icon: (
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-          <circle cx="12" cy="12" r="10"/>
-          <line x1="2" y1="12" x2="22" y2="12"/>
-          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75">
+          <circle cx="12" cy="12" r="10" />
+          <line x1="2" y1="12" x2="22" y2="12" />
+          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
         </svg>
       ),
+      color: "#f59e0b",
     },
     {
       key: "compound",
       href: `/${locale}/compound`,
+      badge: "Interactive Chart",
       icon: (
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-          <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
-          <polyline points="17 6 23 6 23 12"/>
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75">
+          <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
+          <polyline points="17 6 23 6 23 12" />
         </svg>
       ),
+      color: "#8b5cf6",
     },
   ];
 
@@ -172,7 +214,15 @@ function ToolsSection({ locale }: { locale: string }) {
     <section style={{ padding: "5rem 1rem", backgroundColor: "var(--bg)" }}>
       <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
         <div style={{ textAlign: "center", marginBottom: "3rem" }}>
-          <h2 style={{ fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 700, color: "var(--text)", marginBottom: "0.75rem" }}>
+          <h2
+            style={{
+              fontSize: "clamp(1.625rem, 3vw, 2.375rem)",
+              fontWeight: 700,
+              color: "var(--text)",
+              marginBottom: "0.75rem",
+              letterSpacing: "-0.01em",
+            }}
+          >
             {t("title")}
           </h2>
           <p style={{ color: "var(--muted)", fontSize: "1.0625rem", maxWidth: "480px", margin: "0 auto" }}>
@@ -182,31 +232,61 @@ function ToolsSection({ locale }: { locale: string }) {
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
+            gridTemplateColumns: "repeat(auto-fit, minmax(268px, 1fr))",
             gap: "1.5rem",
           }}
         >
-          {tools.map(({ key, href, icon }) => (
+          {tools.map(({ key, href, badge, icon, color }) => (
             <Link
               key={key}
               href={href}
               style={{
                 backgroundColor: "var(--surface)",
                 border: "1px solid var(--border)",
-                borderRadius: "0.75rem",
-                padding: "2rem",
+                borderRadius: "0.875rem",
+                padding: "1.75rem",
                 textDecoration: "none",
                 color: "var(--text)",
                 display: "block",
                 transition: "transform 0.2s, box-shadow 0.2s",
-                boxShadow: "0 1px 3px rgba(0,0,0,0.05)",
+                boxShadow: "0 1px 4px rgba(0,0,0,0.06)",
+                cursor: "pointer",
               }}
             >
-              <div style={{ color: "var(--accent2)", marginBottom: "1rem" }}>{icon}</div>
-              <h3 style={{ fontWeight: 700, fontSize: "1.125rem", marginBottom: "0.5rem" }}>
-                {t(`${key}.title`)}
-              </h3>
-              <p style={{ color: "var(--muted)", fontSize: "0.9375rem", lineHeight: 1.6 }}>
+              <div
+                style={{
+                  width: "52px",
+                  height: "52px",
+                  borderRadius: "0.75rem",
+                  backgroundColor: `${color}18`,
+                  color,
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  marginBottom: "1.25rem",
+                }}
+              >
+                {icon}
+              </div>
+              <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", marginBottom: "0.5rem" }}>
+                <h3 style={{ fontWeight: 700, fontSize: "1.125rem" }}>{t(`${key}.title`)}</h3>
+                <span
+                  style={{
+                    fontSize: "0.6875rem",
+                    fontWeight: 600,
+                    color,
+                    backgroundColor: `${color}15`,
+                    padding: "0.2rem 0.5rem",
+                    borderRadius: "999px",
+                    whiteSpace: "nowrap",
+                    marginLeft: "0.5rem",
+                    marginTop: "0.2rem",
+                  }}
+                >
+                  {badge}
+                </span>
+              </div>
+              <p style={{ color: "var(--muted)", fontSize: "0.9375rem", lineHeight: 1.65 }}>
                 {t(`${key}.description`)}
               </p>
             </Link>
@@ -224,36 +304,36 @@ function FeaturesSection() {
     {
       key: "free",
       icon: (
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
         </svg>
       ),
     },
     {
       key: "realtime",
       icon: (
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-          <circle cx="12" cy="12" r="10"/>
-          <polyline points="12 6 12 12 16 14"/>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+          <circle cx="12" cy="12" r="10" />
+          <polyline points="12 6 12 12 16 14" />
         </svg>
       ),
     },
     {
       key: "global",
       icon: (
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-          <circle cx="12" cy="12" r="10"/>
-          <line x1="2" y1="12" x2="22" y2="12"/>
-          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+          <circle cx="12" cy="12" r="10" />
+          <line x1="2" y1="12" x2="22" y2="12" />
+          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
         </svg>
       ),
     },
     {
       key: "privacy",
       icon: (
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-          <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
-          <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+          <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+          <path d="M7 11V7a5 5 0 0 1 10 0v4" />
         </svg>
       ),
     },
@@ -263,7 +343,14 @@ function FeaturesSection() {
     <section style={{ padding: "5rem 1rem", backgroundColor: "var(--surface)" }}>
       <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
         <div style={{ textAlign: "center", marginBottom: "3rem" }}>
-          <h2 style={{ fontSize: "clamp(1.5rem, 3vw, 2.25rem)", fontWeight: 700, color: "var(--text)", marginBottom: "0.75rem" }}>
+          <h2
+            style={{
+              fontSize: "clamp(1.625rem, 3vw, 2.375rem)",
+              fontWeight: 700,
+              color: "var(--text)",
+              letterSpacing: "-0.01em",
+            }}
+          >
             {t("title")}
           </h2>
         </div>
@@ -280,13 +367,29 @@ function FeaturesSection() {
               style={{
                 backgroundColor: "var(--bg)",
                 border: "1px solid var(--border)",
-                borderRadius: "0.75rem",
+                borderRadius: "0.875rem",
                 padding: "1.5rem",
               }}
             >
-              <div style={{ color: "var(--accent2)", marginBottom: "0.75rem" }}>{icon}</div>
-              <h3 style={{ fontWeight: 600, marginBottom: "0.5rem" }}>{t(`${key}.title`)}</h3>
-              <p style={{ color: "var(--muted)", fontSize: "0.875rem", lineHeight: 1.6 }}>
+              <div
+                style={{
+                  width: "44px",
+                  height: "44px",
+                  borderRadius: "0.625rem",
+                  backgroundColor: "rgba(245,158,11,0.12)",
+                  color: "var(--accent2)",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  marginBottom: "1rem",
+                }}
+              >
+                {icon}
+              </div>
+              <h3 style={{ fontWeight: 600, marginBottom: "0.5rem", fontSize: "1rem" }}>
+                {t(`${key}.title`)}
+              </h3>
+              <p style={{ color: "var(--muted)", fontSize: "0.875rem", lineHeight: 1.65 }}>
                 {t(`${key}.description`)}
               </p>
             </div>
@@ -304,26 +407,42 @@ function StatsSection() {
     { value: "180+", key: "currencies" },
     { value: "4", key: "indicators" },
     { value: "7", key: "languages" },
-    { value: "1", key: "updates" },
+    { value: "1h", key: "updates" },
   ];
 
   return (
-    <section style={{ padding: "4rem 1rem", backgroundColor: "var(--bg)" }}>
+    <section
+      style={{
+        padding: "4rem 1rem",
+        backgroundColor: "var(--bg)",
+        borderTop: "1px solid var(--border)",
+        borderBottom: "1px solid var(--border)",
+      }}
+    >
       <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
         <div
           style={{
             display: "grid",
             gridTemplateColumns: "repeat(auto-fit, minmax(140px, 1fr))",
-            gap: "1.5rem",
+            gap: "2rem",
             textAlign: "center",
           }}
         >
           {stats.map(({ value, key }) => (
             <div key={key}>
-              <div style={{ fontSize: "2.5rem", fontWeight: 800, color: "var(--accent2)" }}>
+              <div
+                style={{
+                  fontSize: "2.75rem",
+                  fontWeight: 800,
+                  color: "var(--accent2)",
+                  letterSpacing: "-0.02em",
+                  lineHeight: 1,
+                  marginBottom: "0.5rem",
+                }}
+              >
                 {value}
               </div>
-              <div style={{ color: "var(--muted)", fontSize: "0.875rem", marginTop: "0.25rem" }}>
+              <div style={{ color: "var(--muted)", fontSize: "0.875rem", fontWeight: 500 }}>
                 {t(key)}
               </div>
             </div>
@@ -345,8 +464,8 @@ export default async function HomePage({
     <>
       <HeroSection locale={locale} />
       <ToolsSection locale={locale} />
-      <FeaturesSection />
       <StatsSection />
+      <FeaturesSection />
       {/* AdSense — bottom only, NOT above fold */}
       <section style={{ padding: "2rem 1rem", backgroundColor: "var(--surface)" }}>
         <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
